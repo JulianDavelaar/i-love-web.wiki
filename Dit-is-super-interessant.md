@@ -16,8 +16,7 @@ Heb je een betaald Claude-abonnement, dan heb je geen OpenRouter en geen API-key
 1. Installeer Claude Code en log in met je Claude-account
 2. Open de terminal in vscodium en voeg de server toe:
    `claude mcp add --transport http frontendchecklist https://mcp.frontendchecklist.io`
-3. Controleer de syntax met `claude mcp add --help`, de vlaggen verschillen per versie
-4. Kies je scope: project-scope zet de server in de repo (teamgenoten krijgen hem mee), user-scope geldt alleen voor jou
+3. typ `claude`, login als dat nodig is en gebruik in gewone taal zoals je gewend bent
 
 Voordeel: tool-calling werkt betrouwbaar en er is geen daglimiet van een gratis model. De rate limit van de checklist-server zelf blijft wel gelden.
 
