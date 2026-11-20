@@ -1,0 +1,1 @@
+Je kan een svelte MCP verbinden met je AI zodat hij rekening houdt met sveltekit
