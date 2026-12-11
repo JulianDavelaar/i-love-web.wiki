@@ -29,18 +29,28 @@ Wij
 - controleren en aftekenen
 
 Welke ai's gebruik je? 
+
 claude
+
 planning & architectuur -> fable
+
 kijken welke taak het beste door welk type agent uigevoerd kan worden
+
 security = fable
+
 video = opus
+
 makkelijk = sonnet
-alle agents communiceren met elkaar via slack
-dashboard met alle agents, wat lukt en wat niet en wanneer en met wie en wat ze communiceren
-heeft ook een agent die om 03:00 al het ai nieuws uitzoekt en alleen doorstuurt wat belangrijk is
+
+- alle agents communiceren met elkaar via slack
+- dashboard met alle agents, wat lukt en wat niet en wanneer en met wie en wat ze communiceren
+- heeft ook een agent die om 03:00 al het ai nieuws uitzoekt en alleen doorstuurt wat belangrijk is
 
 
 Token optimalisatie is belangrijk 
 team van 15 freelancers zoals designers
 
-hoe heb je dat dashboard gemaakt? 
+**Handige software**
+- paseo
+- supabase
+- sentry voor error handling
